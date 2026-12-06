@@ -1,0 +1,9 @@
+{
+  "name": "buffer-rotator",
+  "version": "0.1.0",
+  "description": "Post videos across several separate Buffer accounts, rotating one video per account in turn.",
+  "author": {
+    "name": "corruptiondagger"
+  },
+  "keywords": ["buffer", "video", "tiktok", "social", "rotation", "scheduling"]
+}
